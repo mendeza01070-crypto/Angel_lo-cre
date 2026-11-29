@@ -1,72 +1,106 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Addons de Ángel</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background-color: #121212;
-      color: #f5f5f5;
+      background-color: #0e0e11;
+      color: #f4f4f6;
+      font-family: system-ui, sans-serif;
       margin: 0;
-      padding: 24px;
-      line-height: 1.5;
+      padding: 24px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
-    .contenedor {
-      max-width: 720px;
-      margin: 0 auto;
+    header {
+      text-align: center;
+      max-width: 600px;
+      margin-bottom: 28px;
     }
     h1 {
-      margin-bottom: 8px;
+      margin: 0 0 8px 0;
+      font-size: 1.8rem;
     }
-    p {
-      color: #cccccc;
+    p.sub {
+      color: #9ca3af;
+      margin: 0;
     }
-    .tarjeta {
-      background-color: #1e1e1e;
-      border: 1px solid #333333;
+    .grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 600px;
+    }
+    .card {
+      background: #18181d;
+      border: 1px solid #2a2a33;
       border-radius: 10px;
       padding: 18px;
-      margin-top: 16px;
     }
-    .tarjeta h2 {
-      margin-top: 0;
-      margin-bottom: 6px;
-      font-size: 1.2rem;
+    .card h2 {
+      margin: 0 0 6px 0;
+      font-size: 1.25rem;
     }
-    a.boton {
+    .tag {
       display: inline-block;
-      margin-top: 10px;
-      padding: 10px 16px;
-      background-color: #2ea043;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: bold;
+      background: #272730;
+      color: #d1d5db;
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
     }
-    a.boton:hover {
-      background-color: #3fb950;
+    .card p {
+      color: #b4b8c2;
+      font-size: 0.95rem;
+      margin: 0 0 14px 0;
+      line-height: 1.4;
+    }
+    .btn {
+      display: inline-block;
+      background: #e5e7eb;
+      color: #111827;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
     }
   </style>
 </head>
 <body>
-  <div class="contenedor">
-    <h1>Addons de Ángel</h1>
-    <p>Descargas directas para Minecraft Bedrock Edition.</p>
 
-    <div class="tarjeta">
-      <h2>Aplanar / Limpiar bloques</h2>
-      <p>Archivo: aplanar_BP.mcpack</p>
-      <a class="boton" href="aplanar_BP.mcpack" download>Descargar aplanar_BP.mcpack</a>
+  <header>
+    <h1>Mis Addons para Bedrock</h1>
+    <p class="sub">Recuerda activar las APIs de Beta en los experimentos de tu mundo.</p>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Solicitud de Trabajo (Terror)</h2>
+      <span class="tag">En desarrollo</span>
+      <p>Un contrato nocturno con reglas que cobran vida dentro de tu mundo.</p>
+      <a class="btn" href="solicitud_terror.mcpack" download>Descargar .mcpack</a>
     </div>
 
-    <div class="tarjeta">
-      <h2>Duplicador de contenedor</h2>
-      <p>Archivo: duplicador_BP.mcpack</p>
-      <a class="boton" href="duplicador_BP.mcpack" download>Descargar duplicador_BP.mcpack</a>
+    <div class="card">
+      <h2>Aplanador de Terreno</h2>
+      <span class="tag">Utilidad</span>
+      <p>Menú rápido para limpiar áreas seleccionables en segundos.</p>
+      <a class="btn" href="aplanar_BP.mcpack" download>Descargar .mcpack</a>
+    </div>
+
+    <div class="card">
+      <h2>Duplicador de Contenedores</h2>
+      <span class="tag">Utilidad</span>
+      <p>Script funcional para duplicar ítems directamente desde cofres y contenedores.</p>
+      <a class="btn" href="duplicador_BP.mcpack" download>Descargar .mcpack</a>
     </div>
   </div>
+
 </body>
 </html>
-
