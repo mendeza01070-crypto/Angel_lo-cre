@@ -137,26 +137,31 @@
     
   </div>
 
-  <script>
-    fetch('https://api.github.com/repos/mendeza01070-crypto/Angel_lo-cre/releases/tags/v1.0.0')
-      .then(respuesta => respuesta.json())
-      .then(datos => {
-        const conteos = {};
-        if (Array.isArray(datos.assets)) {
-          datos.assets.forEach(archivo => {
-            conteos[archivo.name] = archivo.download_count;
-          });
-        }
+      <script>
+      fetch('https://api.github.com/repos/mendeza01070-crypto/Angel_lo-cre/releases/tags/v1.0.0')
+        .then(respuesta => respuesta.json())
+        .then(datos => {
+          const conteos = {};
+          if (Array.isArray(datos.assets)) {
+            datos.assets.forEach(archivo => {
+              conteos[archivo.name] = archivo.download_count;
+            });
+          }
 
-        document.getElementById('dl-aplanar').textContent = conteos['aplanar_BP.mcpack'] ?? 0;
-        document.getElementById('dl-duplicador').textContent = conteos['duplicador_BP.mcpack'] ?? 0;
-        document.getElementById('dl-rellenador').textContent = conteos['rellenador.mcpack'] ?? 0;
-      })
-      .catch(() => {
-        document.getElementById('dl-aplanar').textContent = 'N/D';
-        document.getElementById('dl-duplicador').textContent = 'N/D';
-        document.getElementById('dl-rellenador').textContent = 'N/D';
-      });
-  </script>
-</body>
-</html>
+          document.getElementById('dl-aplanar').textContent = conteos['aplanar_BP.mcpack'] ?? 0;
+          document.getElementById('dl-duplicador').textContent = conteos['duplicador_BP.mcpack'] ?? 0;
+          document.getElementById('dl-rellenador').textContent = conteos['rellenador.mcpack'] ?? 0;
+          document.getElementById('dl-apagones').textContent = conteos['apagones.mcpack'] ?? 0;
+          document.getElementById('dl-arch-illager').textContent = conteos['ArchIllager_v1.1.8.mcaddon'] ?? 0;
+          document.getElementById('dl-brujula').textContent = conteos['BrujulaCoordenadas_BP.mcpack'] ?? 0;
+        })
+        .catch(() => {
+          document.getElementById('dl-aplanar').textContent = 'N/D';
+          document.getElementById('dl-duplicador').textContent = 'N/D';
+          document.getElementById('dl-rellenador').textContent = 'N/D';
+          document.getElementById('dl-apagones').textContent = 'N/D';
+          document.getElementById('dl-arch-illager').textContent = 'N/D';
+          document.getElementById('dl-brujula').textContent = 'N/D';
+        });
+      </script>
+  
