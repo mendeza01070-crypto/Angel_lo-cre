@@ -142,7 +142,16 @@
       <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/el_mob_te_pregunta_bp.mcpack" download>Descargar .mcpack</a>
       <p class="downloads">Descargas: <span id="dl-mob-pregunta">Cargando...</span></p>
     </div>
-
+    
+    <div class="card">
+      <h2>Aldea LATAM</h2>
+      <span class="tag">Comportamiento</span>
+      <p>Los aldeanos defienden su barrio con diálogos en chat, sonidos, persecución hasta 45 bloques y un aldeano granjero armado con tridente.</p>
+      <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/villager_v2.mcpack" download>Descargar .mcpack</a>
+      <p class="downloads">Descargas: <span id="dl-aldea-latam">Cargando...</span></p>
+    </div>
+    
+    
   </div>
 
       <script>
@@ -162,6 +171,8 @@
           document.getElementById('dl-apagones').textContent = conteos['apagones.mcpack'] ?? 0;
           document.getElementById('dl-arch-illager').textContent = conteos['ArchIllager_v1.1.8.mcaddon'] ?? 0;
           document.getElementById('dl-brujula').textContent = conteos['BrujulaCoordenadas_BP.mcpack'] ?? 0;
+          document.getElementById('dl-aldea-latam').textContent = conteos['villager_v2.mcpack'] ?? 0;
+          
         })
         .catch(() => {
           document.getElementById('dl-aplanar').textContent = 'N/D';
@@ -171,6 +182,8 @@
           document.getElementById('dl-arch-illager').textContent = 'N/D';
           document.getElementById('dl-brujula').textContent = 'N/D';
           document.getElementById('dl-mob-pregunta').textContent = 'N/D';
+          document.getElementById('dl-aldea-latam').textContent = 'N/D';
+          
       });
  </script>
   
