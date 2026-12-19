@@ -150,6 +150,13 @@
       <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/villager_v2.mcpack" download>Descargar .mcpack</a>
       <p class="downloads">Descargas: <span id="dl-aldea-latam">Cargando...</span></p>
     </div>
+    <div class="card">
+     <h2>Mano de Dios</h2>
+        <span class="tag">Poderes</span>
+        <p>Reliquia con menú de selección para invocar esferas celestes, alterar el clima y desatar explosiones o fuego en área.</p>
+        <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/Hand_of_God_Bedrock.1.mcaddon" download>Descargar .mcaddon</a>
+        <p class="downloads">Descargas: <span id="dl-mano-dios">Cargando...</span></p>
+          </div>
     
     
   </div>
@@ -164,7 +171,7 @@
               conteos[archivo.name] = archivo.download_count;
             });
           }
-
+          document.getElementById('dl-mano-dios').textContent = conteos['Hand_of_God_Bedrock.1.mcaddon'] ?? 0;
           document.getElementById('dl-aplanar').textContent = conteos['aplanar_BP.mcpack'] ?? 0;
           document.getElementById('dl-duplicador').textContent = conteos['duplicador_BP.mcpack'] ?? 0;
           document.getElementById('dl-rellenador').textContent = conteos['rellenador.mcpack'] ?? 0;
@@ -183,6 +190,7 @@
           document.getElementById('dl-brujula').textContent = 'N/D';
           document.getElementById('dl-mob-pregunta').textContent = 'N/D';
           document.getElementById('dl-aldea-latam').textContent = 'N/D';
+          document.getElementById('dl-mano-dios').textContent = 'N/D';
           
       });
  </script>
