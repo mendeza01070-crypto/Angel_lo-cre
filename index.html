@@ -157,7 +157,23 @@
         <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/Hand_of_God_Bedrock.1.mcaddon" download>Descargar .mcaddon</a>
         <p class="downloads">Descargas: <span id="dl-mano-dios">Cargando...</span></p>
           </div>
-    
+     
+    <div class="card">
+        <h2>Arena Mobs</h2>
+        <span class="tag">Combate</span>
+        <p>Enfrenta oleadas y mobs en arena para poner a prueba tu equipo y conseguir acción en tus mundos.</p>
+        <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/ArenaMobs.mcaddon" download>Descargar .mcaddon</a>
+        <p class="downloads">Descargas: <span id="dl-arena-mobs">Cargando...</span></p>
+          </div>
+        
+    <div class="card">
+        <h2>Constructor Ayudante</h2>
+        <span class="tag">Survival</span>
+        <p>Mini obrero crafteable en mesa de trabajo que recolecta materiales, levanta casitas de 5x5 y responde órdenes escritas.</p>
+        <a class="btn" href="https://github.com/mendeza01070-crypto/Angel_lo-cre/releases/download/v1.0.0/Ayudante_Constructor_NUEVO.mcaddon" download>Descargar .mcaddon</a>
+        <p class="downloads">Descargas: <span id="dl-ayudante-constructor">Cargando...</span></p>
+      </div>
+
     
   </div>
 
@@ -179,6 +195,9 @@
           document.getElementById('dl-arch-illager').textContent = conteos['ArchIllager_v1.1.8.mcaddon'] ?? 0;
           document.getElementById('dl-brujula').textContent = conteos['BrujulaCoordenadas_BP.mcpack'] ?? 0;
           document.getElementById('dl-aldea-latam').textContent = conteos['villager_v2.mcpack'] ?? 0;
+          document.getElementById('dl-arena-mobs').textContent = conteos['ArenaMobs.mcaddon'] ?? 0;
+          document.getElementById('dl-ayudante-constructor').textContent = conteos['Ayudante_Constructor_NUEVO.mcaddon'] ?? 0;
+          
           
         })
         .catch(() => {
@@ -191,6 +210,8 @@
           document.getElementById('dl-mob-pregunta').textContent = 'N/D';
           document.getElementById('dl-aldea-latam').textContent = 'N/D';
           document.getElementById('dl-mano-dios').textContent = 'N/D';
+          document.getElementById('dl-arena-mobs').textContent = 'N/D';
+          document.getElementById('dl-ayudante-constructor').textContent = 'N/D';
           
       });
  </script>
